@@ -1,29 +1,21 @@
-# SagaShelf — Short Drama Web App (PWA)
+# SagaShelf — short-series streaming shell
 
-A standalone, responsive catalog prototype inspired by the *public layout patterns* of short-drama streaming websites. It is independently coded and branded; it does not reuse Pocket Saga's source code, logos, protected artwork, or video streams.
+SagaShelf is an independently coded responsive short-series discovery PWA with its own branding and original vector poster artwork. It is a **frontend shell/demo**; it does not clone Pocket Saga's private source, protected videos, or backend.
 
-## Included features
-- Home page with curated demo series shelves
-- Genre chips, live title search, Browse and My List views
-- Series detail modal and episode list
-- Save-to-list using browser local storage
-- Responsive poster artwork generated with CSS gradients (no duplicated external posters)
-- PWA manifest, install prompt and service worker cache
+## Features
+- Browse shelves, genre filters, title search, series detail and episode list
+- Browser-local My List
+- Original SVG artwork included in `assets/`
+- HTML5 video player controls and test clip
+- PWA manifest, install prompt, service-worker caching
 
-## Demo limitations
-The catalog is sample data and original demo descriptions. The episode player is a UI placeholder until you configure video URLs that you own or are licensed to distribute. This starter has no user accounts, server database, streaming backend, payments, or admin CMS.
+## Run
+Serve this folder on localhost or HTTPS. For example: `python -m http.server 8000`.
 
-## Run locally
-Use a local static server (service workers require localhost or HTTPS):
-`python -m http.server 8000`
-Then open `http://localhost:8000`.
+## Deploy on Render
+Create a Static Site, branch `main`, blank build command, publish directory `.`.
 
-## Deploy to Render Static Site
-- Repository branch: `main`
-- Root directory: blank
-- Build command: blank
-- Publish directory: `.`
-Upload the contents of this folder to the GitHub repository root and deploy as a Render **Static Site**, not a Docker Web Service.
+## Connect real content
+In `app.js`, each series accepts `videoUrl:"https://your-authorized-host/video.mp4"` or per-episode `videoUrls:{1:"https://.../ep1.mp4"}`. The player currently uses a public sample MP4 only to test the player shell. Replace it with video files or an API you own or are licensed to use. Confirm media-host CORS; HLS streams require an HLS.js integration for browsers without native HLS.
 
-## Add licensed video
-In `app.js`, extend each series object with your own episode metadata and implement a `<video controls>` source using your authorized HTTPS MP4/HLS delivery URL. For HLS playback, add a compatible HLS player library and ensure CORS is enabled on your media host.
+This project does not yet have authentication, a content database, admin panel, payment system, or an episode-provider integration.
