@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090b14"><meta name="description" content="Discover bite-sized fantasy, romance and drama series.">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon-192.png">
+<title>SagaShelf — Short stories. Big worlds.</title><link rel="stylesheet" href="styles.css">
+</head><body>
+<div class="app">
+<header class="topbar"><a class="brand" href="#" aria-label="SagaShelf home"><span class="brandmark">S</span><span>Saga<span class="accent">Shelf</span></span></a>
+<nav><button class="navlink active" data-page="home">Home</button><button class="navlink" data-page="browse">Browse</button><button class="navlink" data-page="saved">My List</button></nav>
+<div class="right"><label class="search"><span>⌕</span><input id="search" placeholder="Search series..." aria-label="Search series"></label><button id="install" class="install" hidden>Install</button></div></header>
+<main id="main">
+<section class="hero"><div class="hero-art"><div class="hero-glow"></div><div class="hero-lines"></div><span class="hero-kicker">SAGASHELF ORIGINAL</span><div class="hero-title">A world of<br><em>stories.</em></div><p>Quick episodes. Unforgettable twists.</p><button class="cta" id="heroBrowse">Explore series <span>→</span></button><div class="hero-stamp">NEW<br><b>CHAPTERS</b><br>EVERY WEEK</div></div></section>
+<div class="chips" id="chips"></div><div id="sections"></div>
+</main>
+<footer><div class="footbrand">SagaShelf</div><p>Independent demo catalog · Add your own licensed shows and video sources.</p><span>© <span id="year"></span> SagaShelf</span></footer>
+<div class="modal" id="modal" aria-hidden="true"><div class="modal-backdrop" data-close></div><section class="modal-panel" role="dialog" aria-modal="true"><button class="close" data-close aria-label="Close">×</button><div id="modalContent"></div></section></div>
+<div class="toast" id="toast"></div>
+</div><script src="app.js"></script></body></html>

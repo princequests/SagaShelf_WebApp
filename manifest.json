@@ -1,0 +1,23 @@
+{
+  "name": "SagaShelf \u2014 Short Drama & Fantasy",
+  "short_name": "SagaShelf",
+  "description": "Browse short-form drama, romance and fantasy series.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090b14",
+  "theme_color": "#090b14",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
